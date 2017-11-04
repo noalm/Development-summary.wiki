@@ -89,7 +89,7 @@ https://github.com/UB-Mannheim/tesseract
 *     'RANDOMCODE':verify_value
 * }
 * status=kdjw_session.post(url,data=data,headers=headers)
-* f = kdjw_session.get('http://kdjw.hnust.cn/kdjw/framework/main.jsp',headers=headers)
+* f = kdjw_session.get('http://kdjw.cn/kdjw/framework/main.jsp',headers=headers)
 * #print(f.content.decode())
 
 
